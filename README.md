@@ -97,11 +97,11 @@ Bias toward clarity, observability, and predictable failure. The prompts here ca
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [The RSA-2048 Rumor: What&#39;s Real and What to Check](https://sublimecoding.com/blog/rsa-2048-ai-rumor-what-is-real)
+- [Team vs Enterprise: Claude Code and Codex Admin Controls](https://sublimecoding.com/blog/claude-code-vs-codex-controls-by-plan)
 - [Do You Need a Forward Deployed Engineer at Your Startup?](https://sublimecoding.com/blog/forward-deployed-engineer-startup)
 - [Hex.pm RCE: What to Check in Your Elixir App](https://sublimecoding.com/blog/hex-pm-rce-what-to-check-elixir)
 - [1Password&#39;s GitHub Breach: What Your Team Should Check](https://sublimecoding.com/blog/1password-github-breach-what-to-check)
-- [Anthropic&#39;s Rust Rewrite: The Hard Part Was the Verifier](https://sublimecoding.com/blog/anthropic-rust-rewrite-verifier)
-- [How I Vet a Claude Code Skill or Plugin Before It Runs](https://sublimecoding.com/blog/vet-claude-code-skills-plugins)
 <!-- BLOG-POST-LIST:END -->
 
 → More at **[sublimecoding.com/blog](https://sublimecoding.com/blog)**
