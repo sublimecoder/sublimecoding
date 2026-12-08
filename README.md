@@ -97,11 +97,11 @@ Bias toward clarity, observability, and predictable failure. The prompts here ca
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Your Product Calls Live in Your Head. Agents Need Them](https://sublimecoding.com/blog/product-decision-log-ai-agents)
+- [ISO 42001 vs the EU AI Act: What Startups Need](https://sublimecoding.com/blog/iso-42001-vs-eu-ai-act-ai-startups)
 - [What Caps How Many Claude Code Agents You Can Run](https://sublimecoding.com/blog/claude-code-parallel-agents-limit)
 - [Axum vs Actix for AI Agents: Four Rust Frameworks Tested](https://sublimecoding.com/blog/axum-vs-actix-rust-frameworks-ai-agents)
 - [Claude Code and Obsidian Without a Plugin or MCP](https://sublimecoding.com/blog/claude-code-obsidian-without-plugin)
-- [Post-Quantum Migration for App Teams: What to Change](https://sublimecoding.com/blog/post-quantum-migration-app-teams)
-- [Claude Code in GitHub Actions: Lock It Down First](https://sublimecoding.com/blog/claude-code-github-actions-lock-it-down)
 <!-- BLOG-POST-LIST:END -->
 
 → More at **[sublimecoding.com/blog](https://sublimecoding.com/blog)**
