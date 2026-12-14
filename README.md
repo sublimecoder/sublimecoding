@@ -97,11 +97,11 @@ Bias toward clarity, observability, and predictable failure. The prompts here ca
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [What a Security Review Would Flag in Hackathon Apps](https://sublimecoding.com/blog/hackathon-products-security-scan)
 - [What a Founding Engineer Does When Agents Write Code](https://sublimecoding.com/blog/founding-engineer-when-agents-write-code)
 - [What a Vibe-Coded CRM Costs After the Build](https://sublimecoding.com/blog/vibe-coded-crm-security-cost)
 - [Claude Code on a Cron Job: A Nightly Triage Agent](https://sublimecoding.com/blog/claude-code-cron-job-triage-agent)
 - [Your Product Calls Live in Your Head. Agents Need Them](https://sublimecoding.com/blog/product-decision-log-ai-agents)
-- [ISO 42001 vs the EU AI Act: What Startups Need](https://sublimecoding.com/blog/iso-42001-vs-eu-ai-act-ai-startups)
 <!-- BLOG-POST-LIST:END -->
 
 → More at **[sublimecoding.com/blog](https://sublimecoding.com/blog)**
