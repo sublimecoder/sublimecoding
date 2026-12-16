@@ -97,11 +97,11 @@ Bias toward clarity, observability, and predictable failure. The prompts here ca
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude Code Prompt Audit: What It Flagged in My Setup](https://sublimecoding.com/blog/claude-code-prompt-audit)
 - [Claude Code Search Console: What It Found on My Site](https://sublimecoding.com/blog/claude-code-search-console)
 - [What a Security Review Would Flag in Hackathon Apps](https://sublimecoding.com/blog/hackathon-products-security-scan)
 - [What a Founding Engineer Does When Agents Write Code](https://sublimecoding.com/blog/founding-engineer-when-agents-write-code)
 - [What a Vibe-Coded CRM Costs After the Build](https://sublimecoding.com/blog/vibe-coded-crm-security-cost)
-- [Claude Code on a Cron Job: A Nightly Triage Agent](https://sublimecoding.com/blog/claude-code-cron-job-triage-agent)
 <!-- BLOG-POST-LIST:END -->
 
 → More at **[sublimecoding.com/blog](https://sublimecoding.com/blog)**
