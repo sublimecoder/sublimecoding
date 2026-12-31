@@ -97,11 +97,11 @@ Bias toward clarity, observability, and predictable failure. The prompts here ca
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [My Claude Code Memory Was Write-Only](https://sublimecoding.com/blog/claude-code-memory-write-only)
 - [What an Agent&#39;s PR Passes Before It Merges](https://sublimecoding.com/blog/agent-pr-gates-before-merge)
 - [I Installed My Own Agent Pack Like a Buyer Would](https://sublimecoding.com/blog/agent-pack-installed-like-a-buyer)
 - [HubSpot&#39;s Gross Margin Is Already 82.6%](https://sublimecoding.com/blog/hubspot-margin-cheap-code)
 - [Omarchy Runs on a Phone. It Can&#39;t Call 911 Yet.](https://sublimecoding.com/blog/omarchy-phone-omamobile-911)
-- [How the anacron Backdoor Looked in the Diff](https://sublimecoding.com/blog/anacron-backdoor-code-review)
 <!-- BLOG-POST-LIST:END -->
 
 → More at **[sublimecoding.com/blog](https://sublimecoding.com/blog)**
